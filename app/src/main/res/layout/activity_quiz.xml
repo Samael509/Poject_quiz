@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:id="@+id/tvProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вопрос 1/10"
+        android:textColor="#AAAAAA"
+        android:textSize="16sp"
+        android:layout_gravity="center"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_marginTop="8dp"
+        android:max="10"
+        android:progress="1"
+        android:progressTint="#E94560"/>
+
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Вопрос?"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <Button android:id="@+id/btn0"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginBottom="12dp" android:backgroundTint="#16213E"
+        android:textColor="#FFFFFF" android:textSize="16sp"/>
+
+    <Button android:id="@+id/btn1"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginBottom="12dp" android:backgroundTint="#16213E"
+        android:textColor="#FFFFFF" android:textSize="16sp"/>
+
+    <Button android:id="@+id/btn2"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginBottom="12dp" android:backgroundTint="#16213E"
+        android:textColor="#FFFFFF" android:textSize="16sp"/>
+
+    <Button android:id="@+id/btn3"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginBottom="24dp" android:backgroundTint="#16213E"
+        android:textColor="#FFFFFF" android:textSize="16sp"/>
+
+</LinearLayout>
